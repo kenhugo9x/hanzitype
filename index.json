@@ -1,6 +1,2056 @@
 {
-  "dataVersion": "2026.12.03",
-  "vocab": [],
+  "dataVersion": "2026.12.05",
+  "vocab": [
+    {
+      "level": 1,
+      "hanzi": "请问",
+      "pinyin": "qǐngwèn",
+      "plain": "qingwen",
+      "meaning": "Xin hỏi",
+      "topic": "Chào hỏi & Giao tiếp"
+    },
+    {
+      "level": 1,
+      "hanzi": "介绍",
+      "pinyin": "jièshào",
+      "plain": "jieshao",
+      "meaning": "Giới thiệu",
+      "topic": "Chào hỏi & Giao tiếp"
+    },
+    {
+      "level": 1,
+      "hanzi": "同事",
+      "pinyin": "tóngshì",
+      "plain": "tongshi",
+      "meaning": "Đồng nghiệp",
+      "topic": "Công việc & Giao tiếp"
+    },
+    {
+      "level": 1,
+      "hanzi": "亲戚",
+      "pinyin": "qīnqi",
+      "plain": "qinqi",
+      "meaning": "Họ hàng, người thân",
+      "topic": "Gia đình & Bạn bè"
+    },
+    {
+      "level": 1,
+      "hanzi": "邻居",
+      "pinyin": "línjū",
+      "plain": "linju",
+      "meaning": "Hàng xóm",
+      "topic": "Gia đình & Bạn bè"
+    },
+    {
+      "level": 1,
+      "hanzi": "起床",
+      "pinyin": "qǐchuáng",
+      "plain": "qichuang",
+      "meaning": "Thức dậy",
+      "topic": "Sinh hoạt hàng ngày"
+    },
+    {
+      "level": 1,
+      "hanzi": "刷牙",
+      "pinyin": "shuāyá",
+      "plain": "shuaya",
+      "meaning": "Đánh răng",
+      "topic": "Sinh hoạt hàng ngày"
+    },
+    {
+      "level": 1,
+      "hanzi": "午饭",
+      "pinyin": "wǔfàn",
+      "plain": "wufan",
+      "meaning": "Bữa trưa",
+      "topic": "Ăn uống & Mua sắm"
+    },
+    {
+      "level": 1,
+      "hanzi": "结账",
+      "pinyin": "jiézhàng",
+      "plain": "jiezhang",
+      "meaning": "Thanh toán, tính tiền",
+      "topic": "Ăn uống & Mua sắm"
+    },
+    {
+      "level": 1,
+      "hanzi": "找钱",
+      "pinyin": "zhǎoqián",
+      "plain": "zhaoqian",
+      "meaning": "Thối tiền, trả lại tiền thừa",
+      "topic": "Ăn uống & Mua sắm"
+    },
+    {
+      "level": 1,
+      "hanzi": "地铁",
+      "pinyin": "dìtiě",
+      "plain": "ditie",
+      "meaning": "Tàu điện ngầm",
+      "topic": "Giao thông & Du lịch"
+    },
+    {
+      "level": 1,
+      "hanzi": "拐弯",
+      "pinyin": "guǎiwān",
+      "plain": "guaiwan",
+      "meaning": "Rẽ, quẹo",
+      "topic": "Giao thông & Du lịch"
+    },
+    {
+      "level": 1,
+      "hanzi": "头疼",
+      "pinyin": "tóuténg",
+      "plain": "touteng",
+      "meaning": "Đau đầu",
+      "topic": "Sức khỏe & Thời tiết"
+    },
+    {
+      "level": 1,
+      "hanzi": "发烧",
+      "pinyin": "fāshāo",
+      "plain": "fashao",
+      "meaning": "Bị sốt",
+      "topic": "Sức khỏe & Thời tiết"
+    },
+    {
+      "level": 1,
+      "hanzi": "阴天",
+      "pinyin": "yīntiān",
+      "plain": "yintian",
+      "meaning": "Trời âm u, nhiều mây",
+      "topic": "Sức khỏe & Thời tiết"
+    },
+    {
+      "level": 1,
+      "hanzi": "请假",
+      "pinyin": "qǐngjià",
+      "plain": "qingjia",
+      "meaning": "Xin nghỉ phép",
+      "topic": "Công việc & Giao tiếp"
+    },
+    {
+      "level": 1,
+      "hanzi": "加班",
+      "pinyin": "jiābān",
+      "plain": "jiaban",
+      "meaning": "Tăng ca, làm thêm giờ",
+      "topic": "Công việc & Giao tiếp"
+    },
+    {
+      "level": 1,
+      "hanzi": "教室",
+      "pinyin": "jiàoshì",
+      "plain": "jiaoshi",
+      "meaning": "Phòng học, lớp học",
+      "topic": "Công việc & Trường học"
+    },
+    {
+      "level": 1,
+      "hanzi": "零件",
+      "pinyin": "língjiàn",
+      "plain": "lingjian",
+      "meaning": "Linh kiện, phụ tùng",
+      "topic": "Nhà máy điện tử"
+    },
+    {
+      "level": 1,
+      "hanzi": "开关",
+      "pinyin": "kāiguān",
+      "plain": "kaiguan",
+      "meaning": "Công tắc đóng/mở",
+      "topic": "Máy móc & Thiết bị"
+    },
+    {
+      "level": 2,
+      "hanzi": "仓库",
+      "pinyin": "cāngkù",
+      "plain": "cangku",
+      "meaning": "Nhà kho, kho hàng",
+      "topic": "Kho hàng & Vận chuyển"
+    },
+    {
+      "level": 2,
+      "hanzi": "安全",
+      "pinyin": "ānquán",
+      "plain": "anquan",
+      "meaning": "An toàn",
+      "topic": "An toàn lao động"
+    },
+    {
+      "level": 2,
+      "hanzi": "寒暄",
+      "pinyin": "hánxuān",
+      "plain": "hanxuan",
+      "meaning": "Hỏi thăm xã giao",
+      "topic": "Chào hỏi & Giao tiếp"
+    },
+    {
+      "level": 2,
+      "hanzi": "聚会",
+      "pinyin": "jùhuì",
+      "plain": "juhui",
+      "meaning": "Tụ tập, họp mặt",
+      "topic": "Gia đình & Bạn bè"
+    },
+    {
+      "level": 2,
+      "hanzi": "熬夜",
+      "pinyin": "áoyè",
+      "plain": "aoye",
+      "meaning": "Thức khuya",
+      "topic": "Sinh hoạt hàng ngày"
+    },
+    {
+      "level": 2,
+      "hanzi": "准时",
+      "pinyin": "zhǔnshí",
+      "plain": "zhunshi",
+      "meaning": "Đúng giờ",
+      "topic": "Sinh hoạt hàng ngày"
+    },
+    {
+      "level": 2,
+      "hanzi": "打折",
+      "pinyin": "dǎzhé",
+      "plain": "dazhe",
+      "meaning": "Giảm giá, chiết khấu",
+      "topic": "Ăn uống & Mua sắm"
+    },
+    {
+      "level": 2,
+      "hanzi": "发票",
+      "pinyin": "fāpiào",
+      "plain": "fapiao",
+      "meaning": "Hóa đơn",
+      "topic": "Ăn uống & Mua sắm"
+    },
+    {
+      "level": 2,
+      "hanzi": "转账",
+      "pinyin": "zhuǎnzhàng",
+      "plain": "zhuanzhang",
+      "meaning": "Chuyển khoản",
+      "topic": "Ăn uống & Mua sắm"
+    },
+    {
+      "level": 2,
+      "hanzi": "堵车",
+      "pinyin": "dǔchē",
+      "plain": "duche",
+      "meaning": "Tắc đường, kẹt xe",
+      "topic": "Giao thông & Du lịch"
+    },
+    {
+      "level": 2,
+      "hanzi": "行李",
+      "pinyin": "xíngli",
+      "plain": "xingli",
+      "meaning": "Hành lý",
+      "topic": "Giao thông & Du lịch"
+    },
+    {
+      "level": 2,
+      "hanzi": "过敏",
+      "pinyin": "guòmǐn",
+      "plain": "guomin",
+      "meaning": "Dị ứng",
+      "topic": "Sức khỏe & Thời tiết"
+    },
+    {
+      "level": 2,
+      "hanzi": "潮湿",
+      "pinyin": "cháoshī",
+      "plain": "chaoshi",
+      "meaning": "Ẩm ướt, nồm ẩm",
+      "topic": "Sức khỏe & Thời tiết"
+    },
+    {
+      "level": 2,
+      "hanzi": "通知",
+      "pinyin": "tōngzhī",
+      "plain": "tongzhi",
+      "meaning": "Thông báo",
+      "topic": "Công việc & Giao tiếp"
+    },
+    {
+      "level": 2,
+      "hanzi": "复习",
+      "pinyin": "fùxí",
+      "plain": "fuxi",
+      "meaning": "Ôn tập",
+      "topic": "Công việc & Trường học"
+    },
+    {
+      "level": 2,
+      "hanzi": "主板",
+      "pinyin": "zhǔbǎn",
+      "plain": "zhuban",
+      "meaning": "Bo mạch chủ",
+      "topic": "Nhà máy điện tử"
+    },
+    {
+      "level": 2,
+      "hanzi": "组装",
+      "pinyin": "zǔzhuāng",
+      "plain": "zuzhuang",
+      "meaning": "Lắp ráp",
+      "topic": "Nhà máy điện tử"
+    },
+    {
+      "level": 2,
+      "hanzi": "螺丝刀",
+      "pinyin": "luósīdāo",
+      "plain": "luosidao",
+      "meaning": "Tua vít",
+      "topic": "Máy móc & Thiết bị"
+    },
+    {
+      "level": 2,
+      "hanzi": "电源",
+      "pinyin": "diànyuán",
+      "plain": "dianyuan",
+      "meaning": "Nguồn điện",
+      "topic": "Máy móc & Thiết bị"
+    },
+    {
+      "level": 2,
+      "hanzi": "合格",
+      "pinyin": "hégé",
+      "plain": "hege",
+      "meaning": "Đạt tiêu chuẩn, hợp cách",
+      "topic": "Kiểm tra chất lượng"
+    },
+    {
+      "level": 3,
+      "hanzi": "返工",
+      "pinyin": "fǎngōng",
+      "plain": "fangong",
+      "meaning": "Làm lại, sửa hàng lỗi",
+      "topic": "Kiểm tra chất lượng"
+    },
+    {
+      "level": 3,
+      "hanzi": "包装",
+      "pinyin": "bāozhuāng",
+      "plain": "baozhuang",
+      "meaning": "Đóng gói, bao bì",
+      "topic": "Kho hàng & Vận chuyển"
+    },
+    {
+      "level": 3,
+      "hanzi": "入库",
+      "pinyin": "rùkù",
+      "plain": "ruku",
+      "meaning": "Nhập kho",
+      "topic": "Kho hàng & Vận chuyển"
+    },
+    {
+      "level": 3,
+      "hanzi": "出库",
+      "pinyin": "chūkù",
+      "plain": "chuku",
+      "meaning": "Xuất kho",
+      "topic": "Kho hàng & Vận chuyển"
+    },
+    {
+      "level": 3,
+      "hanzi": "口罩",
+      "pinyin": "kǒuzhào",
+      "plain": "kouzhao",
+      "meaning": "Khẩu trang",
+      "topic": "An toàn lao động"
+    },
+    {
+      "level": 3,
+      "hanzi": "手套",
+      "pinyin": "shǒutào",
+      "plain": "shoutao",
+      "meaning": "Găng tay",
+      "topic": "An toàn lao động"
+    },
+    {
+      "level": 3,
+      "hanzi": "作息",
+      "pinyin": "zuòxī",
+      "plain": "zuoxi",
+      "meaning": "Giờ giấc sinh hoạt và làm việc",
+      "topic": "Sinh hoạt hàng ngày"
+    },
+    {
+      "level": 3,
+      "hanzi": "预算",
+      "pinyin": "yùsuàn",
+      "plain": "yusuan",
+      "meaning": "Ngân sách, dự toán",
+      "topic": "Ăn uống & Mua sắm"
+    },
+    {
+      "level": 3,
+      "hanzi": "导航",
+      "pinyin": "dǎoháng",
+      "plain": "daohang",
+      "meaning": "Dẫn đường, định vị",
+      "topic": "Giao thông & Du lịch"
+    },
+    {
+      "level": 3,
+      "hanzi": "中暑",
+      "pinyin": "zhòngshǔ",
+      "plain": "zhongshu",
+      "meaning": "Say nắng, cảm nắng",
+      "topic": "Sức khỏe & Thời tiết"
+    },
+    {
+      "level": 3,
+      "hanzi": "汇报",
+      "pinyin": "huìbào",
+      "plain": "huibao",
+      "meaning": "Báo cáo (với cấp trên)",
+      "topic": "Công việc & Giao tiếp"
+    },
+    {
+      "level": 3,
+      "hanzi": "交接",
+      "pinyin": "jiāojiē",
+      "plain": "jiaojie",
+      "meaning": "Bàn giao (công việc, ca làm)",
+      "topic": "Công việc & Giao tiếp"
+    },
+    {
+      "level": 3,
+      "hanzi": "线路板",
+      "pinyin": "xiànlùbǎn",
+      "plain": "xianluban",
+      "meaning": "Bảng mạch in (PCB)",
+      "topic": "Nhà máy điện tử"
+    },
+    {
+      "level": 3,
+      "hanzi": "贴片",
+      "pinyin": "tiēpiàn",
+      "plain": "tiepian",
+      "meaning": "Dán linh kiện bề mặt (SMT)",
+      "topic": "Nhà máy điện tử"
+    },
+    {
+      "level": 3,
+      "hanzi": "焊锡",
+      "pinyin": "hànxī",
+      "plain": "hanxi",
+      "meaning": "Thiếc hàn",
+      "topic": "Nhà máy điện tử"
+    },
+    {
+      "level": 3,
+      "hanzi": "电阻",
+      "pinyin": "diànzǔ",
+      "plain": "dianzu",
+      "meaning": "Điện trở",
+      "topic": "Nhà máy điện tử"
+    },
+    {
+      "level": 3,
+      "hanzi": "电容",
+      "pinyin": "diànróng",
+      "plain": "dianrong",
+      "meaning": "Tụ điện",
+      "topic": "Nhà máy điện tử"
+    },
+    {
+      "level": 3,
+      "hanzi": "流水线",
+      "pinyin": "liúshuǐxiàn",
+      "plain": "liushuixian",
+      "meaning": "Dây chuyền sản xuất",
+      "topic": "Quy trình sản xuất"
+    },
+    {
+      "level": 3,
+      "hanzi": "保养",
+      "pinyin": "bǎoyǎng",
+      "plain": "baoyang",
+      "meaning": "Bảo dưỡng định kỳ",
+      "topic": "Máy móc & Thiết bị"
+    },
+    {
+      "level": 3,
+      "hanzi": "故障",
+      "pinyin": "gùzhàng",
+      "plain": "guzhang",
+      "meaning": "Sự cố, hỏng hóc máy móc",
+      "topic": "Máy móc & Thiết bị"
+    },
+    {
+      "level": 4,
+      "hanzi": "抽检",
+      "pinyin": "chōujiǎn",
+      "plain": "choujian",
+      "meaning": "Kiểm tra ngẫu nhiên (lấy mẫu)",
+      "topic": "Kiểm tra chất lượng"
+    },
+    {
+      "level": 4,
+      "hanzi": "不良品",
+      "pinyin": "bùliángpǐn",
+      "plain": "buliangpin",
+      "meaning": "Hàng lỗi, sản phẩm không đạt",
+      "topic": "Kiểm tra chất lượng"
+    },
+    {
+      "level": 4,
+      "hanzi": "刮伤",
+      "pinyin": "guāshāng",
+      "plain": "guashang",
+      "meaning": "Trầy xước bề mặt",
+      "topic": "Kiểm tra chất lượng"
+    },
+    {
+      "level": 4,
+      "hanzi": "盘点",
+      "pinyin": "pándiǎn",
+      "plain": "pandian",
+      "meaning": "Kiểm kê kho",
+      "topic": "Kho hàng & Vận chuyển"
+    },
+    {
+      "level": 4,
+      "hanzi": "托盘",
+      "pinyin": "tuōpán",
+      "plain": "tuopan",
+      "meaning": "Tấm kê hàng, pallet",
+      "topic": "Kho hàng & Vận chuyển"
+    },
+    {
+      "level": 4,
+      "hanzi": "防静电",
+      "pinyin": "fángjìngdiàn",
+      "plain": "fangjingdian",
+      "meaning": "Chống tĩnh điện (ESD)",
+      "topic": "An toàn lao động"
+    },
+    {
+      "level": 4,
+      "hanzi": "班组长",
+      "pinyin": "bānzǔzhǎng",
+      "plain": "banzuzhang",
+      "meaning": "Tổ trưởng sản xuất",
+      "topic": "Quản lý & Phối hợp"
+    },
+    {
+      "level": 4,
+      "hanzi": "融洽",
+      "pinyin": "róngqià",
+      "plain": "rongqia",
+      "meaning": "Hòa thuận, ăn ý",
+      "topic": "Gia đình & Bạn bè"
+    },
+    {
+      "level": 4,
+      "hanzi": "报销",
+      "pinyin": "bàoxiāo",
+      "plain": "baoxiao",
+      "meaning": "Thanh toán hoàn ứng chi phí",
+      "topic": "Công việc & Giao tiếp"
+    },
+    {
+      "level": 4,
+      "hanzi": "回流焊",
+      "pinyin": "huíliúhàn",
+      "plain": "huiliuhan",
+      "meaning": "Lò hàn đối lưu (Reflow oven)",
+      "topic": "Nhà máy điện tử"
+    },
+    {
+      "level": 4,
+      "hanzi": "锡膏",
+      "pinyin": "xīgāo",
+      "plain": "xigao",
+      "meaning": "Kem hàn (Solder paste)",
+      "topic": "Nhà máy điện tử"
+    },
+    {
+      "level": 4,
+      "hanzi": "钢网",
+      "pinyin": "gāngwǎng",
+      "plain": "gangwang",
+      "meaning": "Khuôn in thiếc (Stencil)",
+      "topic": "Nhà máy điện tử"
+    },
+    {
+      "level": 4,
+      "hanzi": "波峰焊",
+      "pinyin": "bōfēnghàn",
+      "plain": "bofenghan",
+      "meaning": "Máy hàn sóng (Wave soldering)",
+      "topic": "Nhà máy điện tử"
+    },
+    {
+      "level": 4,
+      "hanzi": "治具",
+      "pinyin": "zhìjù",
+      "plain": "zhiju",
+      "meaning": "Đồ gá, khuôn gá (Jig/Fixture)",
+      "topic": "Máy móc & Thiết bị"
+    },
+    {
+      "level": 4,
+      "hanzi": "校准",
+      "pinyin": "jiàozhǔn",
+      "plain": "jiaozhun",
+      "meaning": "Hiệu chuẩn thiết bị",
+      "topic": "Máy móc & Thiết bị"
+    },
+    {
+      "level": 4,
+      "hanzi": "参数",
+      "pinyin": "cānshù",
+      "plain": "canshu",
+      "meaning": "Thông số kỹ thuật",
+      "topic": "Máy móc & Thiết bị"
+    },
+    {
+      "level": 4,
+      "hanzi": "虚焊",
+      "pinyin": "xūhàn",
+      "plain": "xuhan",
+      "meaning": "Hàn giả, mối hàn không ngấu",
+      "topic": "Kiểm tra chất lượng"
+    },
+    {
+      "level": 4,
+      "hanzi": "短路",
+      "pinyin": "duǎnlù",
+      "plain": "duanlu",
+      "meaning": "Chập mạch, đoản mạch",
+      "topic": "Kiểm tra chất lượng"
+    },
+    {
+      "level": 4,
+      "hanzi": "漏焊",
+      "pinyin": "lòuhàn",
+      "plain": "louhan",
+      "meaning": "Sót mối hàn, thiếu thiếc",
+      "topic": "Kiểm tra chất lượng"
+    },
+    {
+      "level": 4,
+      "hanzi": "批次",
+      "pinyin": "pīcì",
+      "plain": "pici",
+      "meaning": "Lô hàng, đợt sản xuất",
+      "topic": "Kho hàng & Vận chuyển"
+    },
+    {
+      "level": 5,
+      "hanzi": "物料",
+      "pinyin": "wùliào",
+      "plain": "wuliao",
+      "meaning": "Nguyên vật liệu",
+      "topic": "Kho hàng & Vận chuyển"
+    },
+    {
+      "level": 5,
+      "hanzi": "条形码",
+      "pinyin": "tiáoxíngmǎ",
+      "plain": "tiaoxingma",
+      "meaning": "Mã vạch (Barcode)",
+      "topic": "Kho hàng & Vận chuyển"
+    },
+    {
+      "level": 5,
+      "hanzi": "工序",
+      "pinyin": "gōngxù",
+      "plain": "gongxu",
+      "meaning": "Công đoạn sản xuất",
+      "topic": "Quy trình sản xuất"
+    },
+    {
+      "level": 5,
+      "hanzi": "产能",
+      "pinyin": "chǎnnéng",
+      "plain": "channeng",
+      "meaning": "Năng lực sản xuất, sản lượng",
+      "topic": "Quy trình sản xuất"
+    },
+    {
+      "level": 5,
+      "hanzi": "良率",
+      "pinyin": "liánglǜ",
+      "plain": "lianglu",
+      "meaning": "Tỷ lệ hàng đạt chuẩn (Yield rate)",
+      "topic": "Kiểm tra chất lượng"
+    },
+    {
+      "level": 5,
+      "hanzi": "隐患",
+      "pinyin": "yǐnhuàn",
+      "plain": "yinhuan",
+      "meaning": "Mối nguy tiềm ẩn",
+      "topic": "An toàn lao động"
+    },
+    {
+      "level": 5,
+      "hanzi": "协调",
+      "pinyin": "xiétiáo",
+      "plain": "xietiao",
+      "meaning": "Điều phối, phối hợp",
+      "topic": "Quản lý & Phối hợp"
+    },
+    {
+      "level": 5,
+      "hanzi": "表面贴装技术",
+      "pinyin": "biǎomiàn tiēzhuāng jìshù",
+      "plain": "biaomiantiezhuangjishu",
+      "meaning": "Công nghệ dán bề mặt (SMT)",
+      "topic": "Nhà máy điện tử"
+    },
+    {
+      "level": 5,
+      "hanzi": "光学检测",
+      "pinyin": "guāngxué jiǎncè",
+      "plain": "guangxuejiance",
+      "meaning": "Kiểm tra quang học tự động (AOI)",
+      "topic": "Kiểm tra chất lượng"
+    },
+    {
+      "level": 5,
+      "hanzi": "飞针测试",
+      "pinyin": "fēizhēn cèshì",
+      "plain": "feizhenceshi",
+      "meaning": "Kiểm tra mạch bằng kim bay (Flying probe test)",
+      "topic": "Kiểm tra chất lượng"
+    },
+    {
+      "level": 5,
+      "hanzi": "连锡",
+      "pinyin": "liánxī",
+      "plain": "lianxi",
+      "meaning": "Bắc cầu thiếc, dính chân linh kiện",
+      "topic": "Kiểm tra chất lượng"
+    },
+    {
+      "level": 5,
+      "hanzi": "立碑",
+      "pinyin": "lìbēi",
+      "plain": "libei",
+      "meaning": "Lỗi dựng đứng linh kiện (Tombstoning)",
+      "topic": "Kiểm tra chất lượng"
+    },
+    {
+      "level": 5,
+      "hanzi": "防呆",
+      "pinyin": "fángdāi",
+      "plain": "fangdai",
+      "meaning": "Chống sai lỗi thao tác (Poka-yoke)",
+      "topic": "Quy trình sản xuất"
+    },
+    {
+      "level": 5,
+      "hanzi": "静电手环",
+      "pinyin": "jìngdiàn shǒuhuán",
+      "plain": "jingdianshouhuan",
+      "meaning": "Vòng đeo tay chống tĩnh điện",
+      "topic": "An toàn lao động"
+    },
+    {
+      "level": 5,
+      "hanzi": "标准作业程序",
+      "pinyin": "biāozhǔn zuòyè chéngxù",
+      "plain": "biaozhunzuoyechengxu",
+      "meaning": "Quy trình thao tác chuẩn (SOP)",
+      "topic": "Quy trình sản xuất"
+    },
+    {
+      "level": 5,
+      "hanzi": "追溯",
+      "pinyin": "zhuīsù",
+      "plain": "zhuisu",
+      "meaning": "Truy xuất nguồn gốc sản phẩm",
+      "topic": "Kiểm tra chất lượng"
+    },
+    {
+      "level": 5,
+      "hanzi": "先进先出",
+      "pinyin": "xiānjìn xiānchū",
+      "plain": "xianjinxianchu",
+      "meaning": "Nhập trước xuất trước (FIFO)",
+      "topic": "Kho hàng & Vận chuyển"
+    },
+    {
+      "level": 5,
+      "hanzi": "备品备件",
+      "pinyin": "bèipǐn bèijiàn",
+      "plain": "beipinbeijian",
+      "meaning": "Vật tư dự phòng và phụ tùng thay thế",
+      "topic": "Máy móc & Thiết bị"
+    },
+    {
+      "level": 5,
+      "hanzi": "停线",
+      "pinyin": "tíngxiàn",
+      "plain": "tingxian",
+      "meaning": "Dừng chuyền sản xuất",
+      "topic": "Quy trình sản xuất"
+    },
+    {
+      "level": 5,
+      "hanzi": "统筹",
+      "pinyin": "tǒngchóu",
+      "plain": "tongchou",
+      "meaning": "Trù tính tổng thể, điều hành chung",
+      "topic": "Quản lý & Phối hợp"
+    }
+  ],
   "homophones": {},
-  "sentences": []
+  "sentences": [
+    {
+      "level": 1,
+      "fullText": "请问，去地铁站怎么走？",
+      "meaning": "Xin hỏi, đi đến ga tàu điện ngầm như thế nào ạ?",
+      "topic": "Giao thông & Du lịch",
+      "tokens": [
+        {
+          "hanzi": "请问",
+          "pinyin": "qǐngwèn"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù"
+        },
+        {
+          "hanzi": "地铁站",
+          "pinyin": "dìtiězhàn"
+        },
+        {
+          "hanzi": "怎么",
+          "pinyin": "zěnme"
+        },
+        {
+          "hanzi": "走",
+          "pinyin": "zǒu"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "fullText": "今天晚上我要加班。",
+      "meaning": "Tối nay tôi phải tăng ca.",
+      "topic": "Công việc & Giao tiếp",
+      "tokens": [
+        {
+          "hanzi": "今天",
+          "pinyin": "jīntiān"
+        },
+        {
+          "hanzi": "晚上",
+          "pinyin": "wǎnshang"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào"
+        },
+        {
+          "hanzi": "加班",
+          "pinyin": "jiābān"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "fullText": "我有点头疼，想请假。",
+      "meaning": "Tôi hơi đau đầu nên muốn xin nghỉ phép.",
+      "topic": "Sức khỏe & Thời tiết",
+      "tokens": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "有点",
+          "pinyin": "yǒudiǎn"
+        },
+        {
+          "hanzi": "头疼",
+          "pinyin": "tóuténg"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng"
+        },
+        {
+          "hanzi": "请假",
+          "pinyin": "qǐngjià"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "fullText": "请给我介绍一下新同事。",
+      "meaning": "Hãy giới thiệu đồng nghiệp mới cho tôi nhé.",
+      "topic": "Chào hỏi & Giao tiếp",
+      "tokens": [
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng"
+        },
+        {
+          "hanzi": "给我",
+          "pinyin": "gěi wǒ"
+        },
+        {
+          "hanzi": "介绍",
+          "pinyin": "jièshào"
+        },
+        {
+          "hanzi": "一下",
+          "pinyin": "yīxià"
+        },
+        {
+          "hanzi": "新",
+          "pinyin": "xīn"
+        },
+        {
+          "hanzi": "同事",
+          "pinyin": "tóngshì"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "fullText": "服务员，麻烦结账。",
+      "meaning": "Phục vụ ơi, làm ơn tính tiền.",
+      "topic": "Ăn uống & Mua sắm",
+      "tokens": [
+        {
+          "hanzi": "服务员",
+          "pinyin": "fúwùyuán"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "麻烦",
+          "pinyin": "máfan"
+        },
+        {
+          "hanzi": "结账",
+          "pinyin": "jiézhàng"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "fullText": "进车间必须戴安全帽。",
+      "meaning": "Vào xưởng bắt buộc phải đội mũ bảo hộ.",
+      "topic": "An toàn lao động",
+      "tokens": [
+        {
+          "hanzi": "进",
+          "pinyin": "jìn"
+        },
+        {
+          "hanzi": "车间",
+          "pinyin": "chējiān"
+        },
+        {
+          "hanzi": "必须",
+          "pinyin": "bìxū"
+        },
+        {
+          "hanzi": "戴",
+          "pinyin": "dài"
+        },
+        {
+          "hanzi": "安全帽",
+          "pinyin": "ānquánmào"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "fullText": "早上路上堵车，差点迟到。",
+      "meaning": "Buổi sáng trên đường tắc xe nên suýt nữa thì đi muộn.",
+      "topic": "Giao thông & Du lịch",
+      "tokens": [
+        {
+          "hanzi": "早上",
+          "pinyin": "zǎoshang"
+        },
+        {
+          "hanzi": "路上",
+          "pinyin": "lùshang"
+        },
+        {
+          "hanzi": "堵车",
+          "pinyin": "dǔchē"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "差点",
+          "pinyin": "chàdiǎn"
+        },
+        {
+          "hanzi": "迟到",
+          "pinyin": "chídào"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "fullText": "这批货物今天下午要出库。",
+      "meaning": "Lô hàng này chiều nay phải xuất kho.",
+      "topic": "Kho hàng & Vận chuyển",
+      "tokens": [
+        {
+          "hanzi": "这批",
+          "pinyin": "zhè pī"
+        },
+        {
+          "hanzi": "货物",
+          "pinyin": "huòwù"
+        },
+        {
+          "hanzi": "今天",
+          "pinyin": "jīntiān"
+        },
+        {
+          "hanzi": "下午",
+          "pinyin": "xiàwǔ"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào"
+        },
+        {
+          "hanzi": "出库",
+          "pinyin": "chūkù"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "fullText": "请把合格的产品放进包装箱。",
+      "meaning": "Hãy đặt những sản phẩm đạt chuẩn vào thùng đóng gói.",
+      "topic": "Kho hàng & Vận chuyển",
+      "tokens": [
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng"
+        },
+        {
+          "hanzi": "把",
+          "pinyin": "bǎ"
+        },
+        {
+          "hanzi": "合格的",
+          "pinyin": "hégé de"
+        },
+        {
+          "hanzi": "产品",
+          "pinyin": "chǎnpǐn"
+        },
+        {
+          "hanzi": "放进",
+          "pinyin": "fàngjìn"
+        },
+        {
+          "hanzi": "包装箱",
+          "pinyin": "bāozhuāngxiāng"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "fullText": "下班前记得关闭所有电源。",
+      "meaning": "Trước khi tan làm nhớ tắt toàn bộ nguồn điện.",
+      "topic": "An toàn lao động",
+      "tokens": [
+        {
+          "hanzi": "下班前",
+          "pinyin": "xiàbān qián"
+        },
+        {
+          "hanzi": "记得",
+          "pinyin": "jìde"
+        },
+        {
+          "hanzi": "关闭",
+          "pinyin": "guānbì"
+        },
+        {
+          "hanzi": "所有",
+          "pinyin": "suǒyǒu"
+        },
+        {
+          "hanzi": "电源",
+          "pinyin": "diànyuán"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "fullText": "最近天气潮湿，注意防潮。",
+      "meaning": "Dạo này thời tiết nồm ẩm, chú ý chống ẩm nhé.",
+      "topic": "Sức khỏe & Thời tiết",
+      "tokens": [
+        {
+          "hanzi": "最近",
+          "pinyin": "zuìjìn"
+        },
+        {
+          "hanzi": "天气",
+          "pinyin": "tiānqì"
+        },
+        {
+          "hanzi": "潮湿",
+          "pinyin": "cháoshī"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "注意",
+          "pinyin": "zhùyì"
+        },
+        {
+          "hanzi": "防潮",
+          "pinyin": "fángcháo"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "fullText": "这些不良品需要全部返工。",
+      "meaning": "Những sản phẩm lỗi này cần phải làm lại toàn bộ.",
+      "topic": "Kiểm tra chất lượng",
+      "tokens": [
+        {
+          "hanzi": "这些",
+          "pinyin": "zhèxiē"
+        },
+        {
+          "hanzi": "不良品",
+          "pinyin": "bùliángpǐn"
+        },
+        {
+          "hanzi": "需要",
+          "pinyin": "xūyào"
+        },
+        {
+          "hanzi": "全部",
+          "pinyin": "quánbù"
+        },
+        {
+          "hanzi": "返工",
+          "pinyin": "fǎngōng"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "fullText": "流水线上的机器突然发生故障。",
+      "meaning": "Máy móc trên dây chuyền sản xuất đột nhiên gặp sự cố.",
+      "topic": "Máy móc & Thiết bị",
+      "tokens": [
+        {
+          "hanzi": "流水线上的",
+          "pinyin": "liúshuǐxiàn shàng de"
+        },
+        {
+          "hanzi": "机器",
+          "pinyin": "jīqì"
+        },
+        {
+          "hanzi": "突然",
+          "pinyin": "tūrán"
+        },
+        {
+          "hanzi": "发生",
+          "pinyin": "fāshēng"
+        },
+        {
+          "hanzi": "故障",
+          "pinyin": "gùzhàng"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "fullText": "请及时向班组长汇报生产进度。",
+      "meaning": "Hãy báo cáo kịp thời tiến độ sản xuất cho tổ trưởng.",
+      "topic": "Quản lý & Phối hợp",
+      "tokens": [
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng"
+        },
+        {
+          "hanzi": "及时",
+          "pinyin": "jíshí"
+        },
+        {
+          "hanzi": "向",
+          "pinyin": "xiàng"
+        },
+        {
+          "hanzi": "班组长",
+          "pinyin": "bānzǔzhǎng"
+        },
+        {
+          "hanzi": "汇报",
+          "pinyin": "huìbào"
+        },
+        {
+          "hanzi": "生产进度",
+          "pinyin": "shēngchǎn jìndù"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "fullText": "操作线路板时必须佩戴防静电手套。",
+      "meaning": "Khi thao tác bảng mạch in bắt buộc phải đeo găng tay chống tĩnh điện.",
+      "topic": "An toàn lao động",
+      "tokens": [
+        {
+          "hanzi": "操作",
+          "pinyin": "cāozuò"
+        },
+        {
+          "hanzi": "线路板",
+          "pinyin": "xiànlùbǎn"
+        },
+        {
+          "hanzi": "时",
+          "pinyin": "shí"
+        },
+        {
+          "hanzi": "必须",
+          "pinyin": "bìxū"
+        },
+        {
+          "hanzi": "佩戴",
+          "pinyin": "pèidài"
+        },
+        {
+          "hanzi": "防静电",
+          "pinyin": "fángjìngdiàn"
+        },
+        {
+          "hanzi": "手套",
+          "pinyin": "shǒutào"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "fullText": "品管部门正在对这批主板进行抽检。",
+      "meaning": "Bộ phận quản lý chất lượng đang tiến hành kiểm tra lấy mẫu lô bo mạch chủ này.",
+      "topic": "Kiểm tra chất lượng",
+      "tokens": [
+        {
+          "hanzi": "品管部门",
+          "pinyin": "pǐnguǎn bùmén"
+        },
+        {
+          "hanzi": "正在",
+          "pinyin": "zhèngzài"
+        },
+        {
+          "hanzi": "对",
+          "pinyin": "duì"
+        },
+        {
+          "hanzi": "这批",
+          "pinyin": "zhè pī"
+        },
+        {
+          "hanzi": "主板",
+          "pinyin": "zhǔbǎn"
+        },
+        {
+          "hanzi": "进行",
+          "pinyin": "jìnxíng"
+        },
+        {
+          "hanzi": "抽检",
+          "pinyin": "chōujiǎn"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "fullText": "交接班时要仔细核对物料数量。",
+      "meaning": "Khi giao ca phải đối chiếu kỹ lưỡng số lượng nguyên vật liệu.",
+      "topic": "Công việc & Giao tiếp",
+      "tokens": [
+        {
+          "hanzi": "交接班时",
+          "pinyin": "jiāojiēbān shí"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào"
+        },
+        {
+          "hanzi": "仔细",
+          "pinyin": "zǐxì"
+        },
+        {
+          "hanzi": "核对",
+          "pinyin": "héduì"
+        },
+        {
+          "hanzi": "物料",
+          "pinyin": "wùliào"
+        },
+        {
+          "hanzi": "数量",
+          "pinyin": "shùliàng"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "fullText": "外壳表面有明显刮伤，不能出货。",
+      "meaning": "Bề mặt vỏ máy có vết trầy xước rõ rệt, không thể xuất hàng.",
+      "topic": "Kiểm tra chất lượng",
+      "tokens": [
+        {
+          "hanzi": "外壳",
+          "pinyin": "wàiké"
+        },
+        {
+          "hanzi": "表面",
+          "pinyin": "biǎomiàn"
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "yǒu"
+        },
+        {
+          "hanzi": "明显",
+          "pinyin": "míngxiǎn"
+        },
+        {
+          "hanzi": "刮伤",
+          "pinyin": "guāshāng"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "不能",
+          "pinyin": "bùnéng"
+        },
+        {
+          "hanzi": "出货",
+          "pinyin": "chūhuò"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "fullText": "回流焊的温度参数必须严格按标准设置。",
+      "meaning": "Thông số nhiệt độ của lò hàn đối lưu phải được cài đặt nghiêm ngặt theo tiêu chuẩn.",
+      "topic": "Nhà máy điện tử",
+      "tokens": [
+        {
+          "hanzi": "回流焊的",
+          "pinyin": "huíliúhàn de"
+        },
+        {
+          "hanzi": "温度",
+          "pinyin": "wēndù"
+        },
+        {
+          "hanzi": "参数",
+          "pinyin": "cānshù"
+        },
+        {
+          "hanzi": "必须",
+          "pinyin": "bìxū"
+        },
+        {
+          "hanzi": "严格",
+          "pinyin": "yángé"
+        },
+        {
+          "hanzi": "按",
+          "pinyin": "àn"
+        },
+        {
+          "hanzi": "标准",
+          "pinyin": "biāozhǔn"
+        },
+        {
+          "hanzi": "设置",
+          "pinyin": "shèzhì"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "fullText": "钢网清洗不干净会导致锡膏印刷不良。",
+      "meaning": "Vệ sinh khuôn in thiếc không sạch sẽ dẫn đến lỗi in kem hàn.",
+      "topic": "Nhà máy điện tử",
+      "tokens": [
+        {
+          "hanzi": "钢网",
+          "pinyin": "gāngwǎng"
+        },
+        {
+          "hanzi": "清洗",
+          "pinyin": "qīngxǐ"
+        },
+        {
+          "hanzi": "不干净",
+          "pinyin": "bù gānjìng"
+        },
+        {
+          "hanzi": "会导致",
+          "pinyin": "huì dǎozhì"
+        },
+        {
+          "hanzi": "锡膏",
+          "pinyin": "xīgāo"
+        },
+        {
+          "hanzi": "印刷",
+          "pinyin": "yìnshuā"
+        },
+        {
+          "hanzi": "不良",
+          "pinyin": "bùliáng"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "fullText": "工程部正在调试新治具以提高生产良率。",
+      "meaning": "Bộ phận kỹ thuật đang hiệu chỉnh đồ gá mới để nâng cao tỷ lệ hàng đạt chuẩn.",
+      "topic": "Máy móc & Thiết bị",
+      "tokens": [
+        {
+          "hanzi": "工程部",
+          "pinyin": "gōngchéngbù"
+        },
+        {
+          "hanzi": "正在",
+          "pinyin": "zhèngzài"
+        },
+        {
+          "hanzi": "调试",
+          "pinyin": "tiáoshì"
+        },
+        {
+          "hanzi": "新",
+          "pinyin": "xīn"
+        },
+        {
+          "hanzi": "治具",
+          "pinyin": "zhìjù"
+        },
+        {
+          "hanzi": "以",
+          "pinyin": "yǐ"
+        },
+        {
+          "hanzi": "提高",
+          "pinyin": "tígāo"
+        },
+        {
+          "hanzi": "生产",
+          "pinyin": "shēngchǎn"
+        },
+        {
+          "hanzi": "良率",
+          "pinyin": "liánglǜ"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "fullText": "检测发现这块电路板存在虚焊和短路问题。",
+      "meaning": "Kiểm tra phát hiện bảng mạch này tồn tại lỗi hàn giả và chập mạch.",
+      "topic": "Kiểm tra chất lượng",
+      "tokens": [
+        {
+          "hanzi": "检测",
+          "pinyin": "jiǎncè"
+        },
+        {
+          "hanzi": "发现",
+          "pinyin": "fāxiàn"
+        },
+        {
+          "hanzi": "这块",
+          "pinyin": "zhè kuài"
+        },
+        {
+          "hanzi": "电路板",
+          "pinyin": "diànlùbǎn"
+        },
+        {
+          "hanzi": "存在",
+          "pinyin": "cúnzài"
+        },
+        {
+          "hanzi": "虚焊",
+          "pinyin": "xūhàn"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé"
+        },
+        {
+          "hanzi": "短路",
+          "pinyin": "duǎnlù"
+        },
+        {
+          "hanzi": "问题",
+          "pinyin": "wèntí"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "fullText": "各部门需要加强协调，确保按期完成订单。",
+      "meaning": "Các bộ phận cần tăng cường phối hợp để đảm bảo hoàn thành đơn hàng đúng hạn.",
+      "topic": "Quản lý & Phối hợp",
+      "tokens": [
+        {
+          "hanzi": "各部门",
+          "pinyin": "gè bùmén"
+        },
+        {
+          "hanzi": "需要",
+          "pinyin": "xūyào"
+        },
+        {
+          "hanzi": "加强",
+          "pinyin": "jiāqiáng"
+        },
+        {
+          "hanzi": "协调",
+          "pinyin": "xiétiáo"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "确保",
+          "pinyin": "quèbǎo"
+        },
+        {
+          "hanzi": "按期",
+          "pinyin": "ànqī"
+        },
+        {
+          "hanzi": "完成",
+          "pinyin": "wánchéng"
+        },
+        {
+          "hanzi": "订单",
+          "pinyin": "dìngdān"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "fullText": "所有仪器仪表在投入使用前都要经过校准。",
+      "meaning": "Tất cả thiết bị đo lường đều phải được hiệu chuẩn trước khi đưa vào sử dụng.",
+      "topic": "Máy móc & Thiết bị",
+      "tokens": [
+        {
+          "hanzi": "所有",
+          "pinyin": "suǒyǒu"
+        },
+        {
+          "hanzi": "仪器仪表",
+          "pinyin": "yíqì yíbiǎo"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "投入使用前",
+          "pinyin": "tóurù shǐyòng qián"
+        },
+        {
+          "hanzi": "都要",
+          "pinyin": "dōu yào"
+        },
+        {
+          "hanzi": "经过",
+          "pinyin": "jīngguò"
+        },
+        {
+          "hanzi": "校准",
+          "pinyin": "jiàozhǔn"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "fullText": "所有作业员必须严格遵守标准作业程序，杜绝违规操作。",
+      "meaning": "Tất cả công nhân vận hành phải tuân thủ nghiêm ngặt quy trình thao tác chuẩn, nghiêm cấm thao tác sai quy định.",
+      "topic": "Quy trình sản xuất",
+      "tokens": [
+        {
+          "hanzi": "所有",
+          "pinyin": "suǒyǒu"
+        },
+        {
+          "hanzi": "作业员",
+          "pinyin": "zuòyèyuán"
+        },
+        {
+          "hanzi": "必须",
+          "pinyin": "bìxū"
+        },
+        {
+          "hanzi": "严格",
+          "pinyin": "yángé"
+        },
+        {
+          "hanzi": "遵守",
+          "pinyin": "zūnshǒu"
+        },
+        {
+          "hanzi": "标准作业程序",
+          "pinyin": "biāozhǔn zuòyè chéngxù"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "杜绝",
+          "pinyin": "dùjué"
+        },
+        {
+          "hanzi": "违规",
+          "pinyin": "wéiguī"
+        },
+        {
+          "hanzi": "操作",
+          "pinyin": "cāozuò"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "fullText": "仓库管理必须坚持先进先出原则，避免物料过期受潮。",
+      "meaning": "Quản lý kho bắt buộc phải kiên trì nguyên tắc nhập trước xuất trước, tránh để nguyên vật liệu quá hạn hoặc bị ẩm.",
+      "topic": "Kho hàng & Vận chuyển",
+      "tokens": [
+        {
+          "hanzi": "仓库管理",
+          "pinyin": "cāngkù guǎnlǐ"
+        },
+        {
+          "hanzi": "必须",
+          "pinyin": "bìxū"
+        },
+        {
+          "hanzi": "坚持",
+          "pinyin": "jiānchí"
+        },
+        {
+          "hanzi": "先进先出",
+          "pinyin": "xiānjìn xiānchū"
+        },
+        {
+          "hanzi": "原则",
+          "pinyin": "yuánzé"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "避免",
+          "pinyin": "bìmiǎn"
+        },
+        {
+          "hanzi": "物料",
+          "pinyin": "wùliào"
+        },
+        {
+          "hanzi": "过期",
+          "pinyin": "guòqī"
+        },
+        {
+          "hanzi": "受潮",
+          "pinyin": "shòucháo"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "fullText": "通过光学检测系统，我们能快速识别贴片后的连锡和立碑。",
+      "meaning": "Thông qua hệ thống kiểm tra quang học tự động, chúng ta có thể nhận diện nhanh lỗi bắc cầu thiếc và dựng linh kiện sau khi dán SMT.",
+      "topic": "Kiểm tra chất lượng",
+      "tokens": [
+        {
+          "hanzi": "通过",
+          "pinyin": "tōngguò"
+        },
+        {
+          "hanzi": "光学检测",
+          "pinyin": "guāngxué jiǎncè"
+        },
+        {
+          "hanzi": "系统",
+          "pinyin": "xìtǒng"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒmen"
+        },
+        {
+          "hanzi": "能",
+          "pinyin": "néng"
+        },
+        {
+          "hanzi": "快速",
+          "pinyin": "kuàisù"
+        },
+        {
+          "hanzi": "识别",
+          "pinyin": "shíbié"
+        },
+        {
+          "hanzi": "贴片后的",
+          "pinyin": "tiēpiàn hòu de"
+        },
+        {
+          "hanzi": "连锡",
+          "pinyin": "liánxī"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé"
+        },
+        {
+          "hanzi": "立碑",
+          "pinyin": "lìbēi"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "fullText": "进入防静电区域前，请先测试静电手环是否接地良好。",
+      "meaning": "Trước khi bước vào khu vực chống tĩnh điện, vui lòng kiểm tra xem vòng đeo tay tĩnh điện có tiếp đất tốt hay không.",
+      "topic": "An toàn lao động",
+      "tokens": [
+        {
+          "hanzi": "进入",
+          "pinyin": "jìnrù"
+        },
+        {
+          "hanzi": "防静电",
+          "pinyin": "fángjìngdiàn"
+        },
+        {
+          "hanzi": "区域前",
+          "pinyin": "qūyù qián"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "请先",
+          "pinyin": "qǐng xiān"
+        },
+        {
+          "hanzi": "测试",
+          "pinyin": "cèshì"
+        },
+        {
+          "hanzi": "静电手环",
+          "pinyin": "jìngdiàn shǒuhuán"
+        },
+        {
+          "hanzi": "是否",
+          "pinyin": "shìfǒu"
+        },
+        {
+          "hanzi": "接地",
+          "pinyin": "jiēdì"
+        },
+        {
+          "hanzi": "良好",
+          "pinyin": "liánghǎo"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "fullText": "当产线出现严重品质异常时，必须立即停线并排查原因。",
+      "meaning": "Khi dây chuyền xuất hiện bất thường nghiêm trọng về chất lượng, bắt buộc phải dừng chuyền ngay lập tức và rà soát nguyên nhân.",
+      "topic": "Quy trình sản xuất",
+      "tokens": [
+        {
+          "hanzi": "当",
+          "pinyin": "dāng"
+        },
+        {
+          "hanzi": "产线",
+          "pinyin": "chǎnxiàn"
+        },
+        {
+          "hanzi": "出现",
+          "pinyin": "chūxiàn"
+        },
+        {
+          "hanzi": "严重",
+          "pinyin": "yánzhòng"
+        },
+        {
+          "hanzi": "品质异常",
+          "pinyin": "pǐnzhì yìcháng"
+        },
+        {
+          "hanzi": "时",
+          "pinyin": "shí"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "必须",
+          "pinyin": "bìxū"
+        },
+        {
+          "hanzi": "立即",
+          "pinyin": "lìjí"
+        },
+        {
+          "hanzi": "停线",
+          "pinyin": "tíngxiàn"
+        },
+        {
+          "hanzi": "并",
+          "pinyin": "bìng"
+        },
+        {
+          "hanzi": "排查",
+          "pinyin": "páichá"
+        },
+        {
+          "hanzi": "原因",
+          "pinyin": "yuányīn"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "fullText": "针对当前测试工序的产能瓶颈，我们需要统筹调配人手和设备。",
+      "meaning": "Đối với điểm nghẽn năng suất ở công đoạn kiểm tra hiện tại, chúng ta cần điều phối tổng thể nhân lực và thiết bị.",
+      "topic": "Quản lý & Phối hợp",
+      "tokens": [
+        {
+          "hanzi": "针对",
+          "pinyin": "zhēnduì"
+        },
+        {
+          "hanzi": "当前",
+          "pinyin": "dāngqián"
+        },
+        {
+          "hanzi": "测试工序的",
+          "pinyin": "cèshì gōngxù de"
+        },
+        {
+          "hanzi": "产能",
+          "pinyin": "chǎnnéng"
+        },
+        {
+          "hanzi": "瓶颈",
+          "pinyin": "píngjǐng"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒmen"
+        },
+        {
+          "hanzi": "需要",
+          "pinyin": "xūyào"
+        },
+        {
+          "hanzi": "统筹",
+          "pinyin": "tǒngchóu"
+        },
+        {
+          "hanzi": "调配",
+          "pinyin": "tiáopèi"
+        },
+        {
+          "hanzi": "人手",
+          "pinyin": "rénshǒu"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé"
+        },
+        {
+          "hanzi": "设备",
+          "pinyin": "shèbèi"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ]
+    }
+  ]
 }
