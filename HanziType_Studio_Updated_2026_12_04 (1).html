@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HanziType Studio — Đời sống, Công ty, Công xưởng (2026.12.04)</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-2: #0b1220;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #22c55e;
+      --warn: #f59e0b;
+      --border: rgba(148, 163, 184, 0.18);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 20px;
+    }
+    .container { max-width: 1040px; margin: 0 auto; }
+    header {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    h1 { margin: 0; font-size: 1.4rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; }
+    .badge {
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .tab-btn {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 9px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #06202a;
+      border-color: var(--accent);
+    }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+    input, select {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 9px 12px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+    }
+    input { flex: 1; min-width: 220px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .hanzi { font-size: 1.85rem; font-weight: 700; color: #fff; }
+    .pinyin { color: var(--accent); font-size: 0.95rem; font-weight: 600; }
+    .meaning { color: var(--text); font-size: 0.98rem; }
+    .topic-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.14);
+      color: #86efac;
+    }
+    .btn {
+      background: var(--card-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.82rem;
+    }
+    .btn.done {
+      background: rgba(34, 197, 94, 0.2);
+      border-color: var(--accent-2);
+      color: #bbf7d0;
+    }
+    .sentence-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 12px;
+    }
+    .zh-sent { font-size: 1.25rem; font-weight: 600; }
+    .py-sent { color: var(--accent); font-size: 0.92rem; margin: 4px 0; }
+    .vi-sent { color: #e2e8f0; }
+    .homophone-note { color: var(--warn); font-size: 0.88rem; }
+    .hidden { display: none; }
+    .stats { font-size: 0.88rem; color: var(--muted); margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div>
+      <h1>HanziType Studio — Cập nhật Từ vựng &amp; Câu ghép</h1>
+      <div class="meta">Chủ đề: Đời sống • Công ty • Công xưởng • Từ đồng âm (Homophones)</div>
+    </div>
+    <span class="badge" id="versionBadge">DATA_VERSION: 2026.12.04</span>
+  </header>
+
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="vocab">Từ vựng (<span id="vocabCount">0</span>)</button>
+    <button class="tab-btn" data-tab="sentences">Câu ghép giao tiếp (<span id="sentCount">0</span>)</button>
+    <button class="tab-btn" data-tab="homophones">Từ đồng âm gây nhiễu (<span id="homoCount">0</span>)</button>
+  </div>
+
+  <div class="controls">
+    <input id="searchInput" type="text" placeholder="Tìm chữ Hán, Pinyin hoặc nghĩa tiếng Việt..." />
+    <select id="topicFilter">
+      <option value="all">Tất cả chủ đề</option>
+      <option value="Đời sống">Đời sống</option>
+      <option value="Công ty">Công ty</option>
+      <option value="Công xưởng">Công xưởng</option>
+    </select>
+  </div>
+
+  <div class="stats" id="progressStats"></div>
+
+  <section id="tab-vocab" class="grid"></section>
+  <section id="tab-sentences" class="hidden"></section>
+  <section id="tab-homophones" class="grid hidden"></section>
+</div>
+
+<script>
+  const DATA_VERSION = "2026.12.04";
+  const STORAGE_KEY = "hanzitype_studio_progress_" + DATA_VERSION;
+
+  // Giữ tương thích và đồng bộ sạch sẽ tiến trình học từ các phiên bản trước nếu có
+  function loadProgress() {
+    try {
+      const current = localStorage.getItem(STORAGE_KEY);
+      if (current) return JSON.parse(current);
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k && k.startsWith("hanzitype_studio_progress_")) {
+          const prev = JSON.parse(localStorage.getItem(k) || "{}");
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(prev));
+          return prev;
+        }
+      }
+    } catch (e) {}
+    return { mastered: [] };
+  }
+
+  let progress = loadProgress();
+  function saveProgress() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+    } catch (e) {}
+    updateStats();
+  }
+
+  const VOCAB = [
+    // Đời sống
+    { id: "v1", topic: "Đời sống", hanzi: "习惯", pinyin: "xí guàn", meaning: "Thói quen; quen với" },
+    { id: "v2", topic: "Đời sống", hanzi: "放松", pinyin: "fàng sōng", meaning: "Thư giãn, thả lỏng" },
+    { id: "v3", topic: "Đời sống", hanzi: "安排", pinyin: "ān pái", meaning: "Sắp xếp, bố trí" },
+    { id: "v4", topic: "Đời sống", hanzi: "提醒", pinyin: "tí xǐng", meaning: "Nhắc nhở, lưu ý" },
+    { id: "v5", topic: "Đời sống", hanzi: "健康", pinyin: "jiàn kāng", meaning: "Sức khỏe; khỏe mạnh" },
+    { id: "v6", topic: "Đời sống", hanzi: "顺路", pinyin: "shùn lù", meaning: "Tiện đường" },
+
+    // Công ty
+    { id: "v7", topic: "Công ty", hanzi: "协调", pinyin: "xié tiáo", meaning: "Điều phối, phối hợp" },
+    { id: "v8", topic: "Công ty", hanzi: "进度", pinyin: "jìn dù", meaning: "Tiến độ công việc" },
+    { id: "v9", topic: "Công ty", hanzi: "交班", pinyin: "jiāo bān", meaning: "Giao ca, bàn giao ca trực" },
+    { id: "v10", topic: "Công ty", hanzi: "确认", pinyin: "què rèn", meaning: "Xác nhận" },
+    { id: "v11", topic: "Công ty", hanzi: "汇报", pinyin: "huì bào", meaning: "Báo cáo (lên cấp trên/nhóm)" },
+    { id: "v12", topic: "Công ty", hanzi: "部门", pinyin: "bù mén", meaning: "Bộ phận, phòng ban" },
+
+    // Công xưởng
+    { id: "v13", topic: "Công xưởng", hanzi: "故障", pinyin: "gù zhàng", meaning: "Sự cố, trục trặc máy móc" },
+    { id: "v14", topic: "Công xưởng", hanzi: "耗材", pinyin: "hào cái", meaning: "Vật tư tiêu hao" },
+    { id: "v15", topic: "Công xưởng", hanzi: "治具", pinyin: "zhì jù", meaning: "Đồ gá / Jig / Carrier" },
+    { id: "v16", topic: "Công xưởng", hanzi: "调试", pinyin: "tiáo shì", meaning: "Chạy thử, hiệu chỉnh, debug thiết bị" },
+    { id: "v17", topic: "Công xưởng", hanzi: "保养", pinyin: "bǎo yǎng", meaning: "Bảo dưỡng định kỳ (PM)" },
+    { id: "v18", topic: "Công xưởng", hanzi: "备件", pinyin: "bèi jiàn", meaning: "Phụ tùng thay thế (Spare parts)" }
+  ];
+
+  const SENTENCES = [
+    {
+      id: "s1",
+      topic: "Đời sống",
+      hanzi: "虽然最近下班比较晚，但是我还是尽量每天早睡，保持身体健康。",
+      pinyin: "Suīrán zuìjìn xiàbān bǐjiào wǎn, dànshì wǒ háishì jǐnliàng měitiān zǎoshuì, bǎochí shēntǐ jiànkāng.",
+      meaning: "Tuy dạo này tan ca hơi muộn, nhưng tôi vẫn cố gắng đi ngủ sớm mỗi ngày để giữ gìn sức khỏe."
+    },
+    {
+      id: "s2",
+      topic: "Đời sống",
+      hanzi: "如果你今天顺路经过超市，就帮我买一瓶水，顺便提醒我晚上早点休息。",
+      pinyin: "Rúguǒ nǐ jīntiān shùnlù jīngguò chāoshì, jiù bāng wǒ mǎi yì píng shuǐ, shùnbiàn tíxǐng wǒ wǎnshang zǎodiǎn xiūxi.",
+      meaning: "Nếu hôm nay bạn tiện đường đi qua siêu thị thì mua giúp mình một chai nước, tiện thể nhắc mình tối nay nghỉ ngơi sớm."
+    },
+    {
+      id: "s3",
+      topic: "Công ty",
+      hanzi: "为了赶上本周的交付进度，我们需要各部门提前协调，并在下午五点前确认最终方案。",
+      pinyin: "Wèile gǎnshàng běn zhōu de jiāofù jìndù, wǒmen xūyào gè bùmén tíqián xiétiáo, bìng zài xiàwǔ wǔ diǎn qián què rèn zuìzhōng fāng'àn.",
+      meaning: "Để kịp tiến độ giao hàng tuần này, chúng ta cần các bộ phận phối hợp trước và xác nhận phương án cuối cùng trước 5 giờ chiều."
+    },
+    {
+      id: "s4",
+      topic: "Công ty",
+      hanzi: "交班前请先把今天的问题整理清楚，然后向主管汇报，以免下一班出现误解。",
+      pinyin: "Jiāobān qián qǐng xiān bǎ jīntiān de wèntí zhěnglǐ qīngchu, ránhòu xiàng zhǔguǎn huìbào, yǐmiǎn xià yì bān chūxiàn wùjiě.",
+      meaning: "Trước khi giao ca hãy sắp xếp rõ các vấn đề hôm nay, sau đó báo cáo với quản lý để tránh hiểu lầm ở ca sau."
+    },
+    {
+      id: "s5",
+      topic: "Công xưởng",
+      hanzi: "产线突然出现故障，工程部立刻过来调试设备，同时更换损坏的治具和备件。",
+      pinyin: "Chǎnxiàn tūrán chūxiàn gùzhàng, gōngchéngbù lìkè guòlái tiáoshì shèbèi, tóngshí gēnghuàn sǔnhuài de zhìjù hé bèijiàn.",
+      meaning: "Dây chuyền đột ngột gặp sự cố, bộ phận kỹ thuật lập tức qua hiệu chỉnh thiết bị, đồng thời thay đồ gá và phụ tùng bị hỏng."
+    },
+    {
+      id: "s6",
+      topic: "Công xưởng",
+      hanzi: "只要按时完成设备保养并提前核对耗材库存，就能减少停机时间，提高生产效率。",
+      pinyin: "Zhǐyào ànshí wánchéng shèbèi bǎoyǎng bìng tíqián héduì hàocái kùcún, jiù néng jiǎnshǎo tíngjī shíjiān, tígāo shēngchǎn xiàolǜ.",
+      meaning: "Chỉ cần hoàn thành bảo dưỡng thiết bị đúng hạn và kiểm tra tồn kho vật tư tiêu hao sớm thì có thể giảm thời gian dừng máy và tăng hiệu suất sản xuất."
+    }
+  ];
+
+  const HOMOPHONES = [
+    {
+      id: "h1",
+      topic: "Công ty",
+      hanzi: "配 / 陪",
+      pinyin: "pèi / péi",
+      meaning: "配 (pèi): phối hợp, trang bị, xứng đôi | 陪 (péi): đi cùng, đồng hành",
+      note: "Dễ nhầm thanh điệu: 配 (thanh 4) vs 陪 (thanh 2)."
+    },
+    {
+      id: "h2",
+      topic: "Công xưởng",
+      hanzi: "修 / 休",
+      pinyin: "xiū / xiū",
+      meaning: "修 (xiū): sửa chữa, bảo trì | 休 (xiū): nghỉ ngơi, nghỉ phép",
+      note: "Cùng âm xiū (thanh 1) nhưng khác bộ thủ và nghĩa: 修 (sửa) vs 休 (nghỉ)."
+    },
+    {
+      id: "h3",
+      topic: "Công xưởng",
+      hanzi: "检 / 减",
+      pinyin: "jiǎn / jiǎn",
+      meaning: "检 (jiǎn): kiểm tra, kiểm định | 减 (jiǎn): giảm, cắt giảm",
+      note: "Cùng âm jiǎn (thanh 3): 检查 (kiểm tra) vs 减少 (giảm bớt)."
+    },
+    {
+      id: "h4",
+      topic: "Đời sống",
+      hanzi: "事 / 是 / 室",
+      pinyin: "shì / shì / shì",
+      meaning: "事 (shì): việc, sự việc | 是 (shì): là, đúng | 室 (shì): phòng, gian",
+      note: "Cả ba đều đọc là shì (thanh 4), phân biệt theo ngữ cảnh: 事情 (sự việc), 办公室 (văn phòng)."
+    },
+    {
+      id: "h5",
+      topic: "Công ty",
+      hanzi: "制 / 治",
+      pinyin: "zhì / zhì",
+      meaning: "制 (zhì): chế tạo, quy chế | 治 (zhì): xử lý, trị liệu, quản trị",
+      note: "Cùng âm zhì (thanh 4): 制造 (chế tạo) vs 治具 (đồ gá) / 治理 (xử lý)."
+    },
+    {
+      id: "h6",
+      topic: "Đời sống",
+      hanzi: "再 / 在",
+      pinyin: "zài / zài",
+      meaning: "再 (zài): lại, thêm nữa (sắp tới) | 在 (zài): ở, đang (hiện tại)",
+      note: "Cùng âm zài (thanh 4): 再见 (hẹn gặp lại) vs 在家 (ở nhà)."
+    }
+  ];
+
+  document.getElementById("vocabCount").textContent = VOCAB.length;
+  document.getElementById("sentCount").textContent = SENTENCES.length;
+  document.getElementById("homoCount").textContent = HOMOPHONES.length;
+
+  let activeTab = "vocab";
+  const searchEl = document.getElementById("searchInput");
+  const topicEl = document.getElementById("topicFilter");
+
+  function matchFilter(item) {
+    const q = searchEl.value.trim().toLowerCase();
+    const t = topicEl.value;
+    const topicOk = t === "all" || item.topic === t;
+    if (!topicOk) return false;
+    if (!q) return true;
+    return (
+      (item.hanzi && item.hanzi.toLowerCase().includes(q)) ||
+      (item.pinyin && item.pinyin.toLowerCase().includes(q)) ||
+      (item.meaning && item.meaning.toLowerCase().includes(q))
+    );
+  }
+
+  function toggleMastered(id) {
+    const idx = progress.mastered.indexOf(id);
+    if (idx >= 0) progress.mastered.splice(idx, 1);
+    else progress.mastered.push(id);
+    saveProgress();
+    render();
+  }
+
+  function updateStats() {
+    document.getElementById("progressStats").textContent =
+      `Phiên bản dữ liệu: ${DATA_VERSION} • Đã đánh dấu thuộc: ${progress.mastered.length} mục`;
+  }
+
+  function render() {
+    const vocabSec = document.getElementById("tab-vocab");
+    const sentSec = document.getElementById("tab-sentences");
+    const homoSec = document.getElementById("tab-homophones");
+
+    vocabSec.classList.toggle("hidden", activeTab !== "vocab");
+    sentSec.classList.toggle("hidden", activeTab !== "sentences");
+    homoSec.classList.toggle("hidden", activeTab !== "homophones");
+
+    vocabSec.innerHTML = VOCAB.filter(matchFilter).map(v => {
+      const isDone = progress.mastered.includes(v.id);
+      return `
+        <div class="card">
+          <div>
+            <span class="topic-tag">${v.topic}</span>
+            <div class="hanzi">${v.hanzi}</div>
+            <div class="pinyin">${v.pinyin}</div>
+            <div class="meaning">${v.meaning}</div>
+          </div>
+          <button class="btn ${isDone ? "done" : ""}" onclick="toggleMastered('${v.id}')">
+            ${isDone ? "✓ Đã thuộc" : "Đánh dấu đã thuộc"}
+          </button>
+        </div>
+      `;
+    }).join("") || "<p>Không tìm thấy từ vựng phù hợp.</p>";
+
+    sentSec.innerHTML = SENTENCES.filter(matchFilter).map(s => {
+      const isDone = progress.mastered.includes(s.id);
+      return `
+        <div class="sentence-box">
+          <span class="topic-tag">${s.topic}</span>
+          <div class="zh-sent">${s.hanzi}</div>
+          <div class="py-sent">${s.pinyin}</div>
+          <div class="vi-sent">${s.meaning}</div>
+          <div style="margin-top:10px;">
+            <button class="btn ${isDone ? "done" : ""}" onclick="toggleMastered('${s.id}')">
+              ${isDone ? "✓ Đã luyện xong" : "Đánh dấu đã luyện"}
+            </button>
+          </div>
+        </div>
+      `;
+    }).join("") || "<p>Không tìm thấy câu ghép phù hợp.</p>";
+
+    homoSec.innerHTML = HOMOPHONES.filter(matchFilter).map(h => `
+      <div class="card">
+        <div>
+          <span class="topic-tag">${h.topic}</span>
+          <div class="hanzi">${h.hanzi}</div>
+          <div class="pinyin">${h.pinyin}</div>
+          <div class="meaning">${h.meaning}</div>
+          <div class="homophone-note" style="margin-top:8px;">${h.note}</div>
+        </div>
+      </div>
+    `).join("") || "<p>Không tìm thấy cặp từ đồng âm phù hợp.</p>";
+
+    updateStats();
+  }
+
+  document.querySelectorAll(".tab-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeTab = btn.dataset.tab;
+      render();
+    });
+  });
+
+  searchEl.addEventListener("input", render);
+  topicEl.addEventListener("change", render);
+
+  render();
+</script>
+</body>
+</html>
